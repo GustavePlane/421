@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — 925 Проба</title>
+<meta name="description" content="Каталог православных ювелирных изделий из серебра 925 пробы: кресты, кольца, образки, цепи, крестильные наборы.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap">
+    <span>Ручная работа · Именное клеймо · Отправка по России</span>
+    <a class="topline__tel" href="tel:+79011976905">8 901 197-69-05</a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <svg class="icon logo__mark"><use href="assets/img/icons.svg#icon-stamp"></use></svg>
+      <span class="logo__type">
+        <span class="logo__name">925 Проба</span>
+        <span class="logo__sub">Серебряная мастерская</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О мастерской</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="catalog.html" class="text-link">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-search"></use></svg>
+        Поиск
+      </a>
+      <a href="#" class="icon-btn" aria-label="Избранное">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-check"></use></svg>
+      </a>
+      <a href="#" class="icon-btn" aria-label="Корзина">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-bag"></use></svg>
+        <span class="count js-cart-count">0</span>
+      </a>
+      <button class="burger icon-btn" aria-label="Меню">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <div class="mobile-nav__top">
+    <span class="logo__name">Меню</span>
+    <button class="mobile-nav__close icon-btn" aria-label="Закрыть">
+      <svg class="icon"><use href="assets/img/icons.svg#icon-close"></use></svg>
+    </button>
+  </div>
+  <a href="index.html">Главная</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О мастерской</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__meta">8 901 197-69-05<br>proba925@mail.ru</div>
+</div>
+
+<div class="page-head">
+  <div class="wrap">
+    <div class="crumbs">
+      <a href="index.html">Главная</a> / <span>Каталог</span>
+    </div>
+    <h1 class="title-2">Каталог изделий</h1>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="catalog">
+
+      <aside class="filters">
+        <div class="filters__group">
+          <div class="filters__title">Категории</div>
+          <ul class="filters__list">
+            <li><button class="js-filter-cat is-active" data-cat="all">Все категории <span>30</span></button></li>
+            <li><button class="js-filter-cat" data-cat="crosses">Кресты <span>6</span></button></li>
+            <li><button class="js-filter-cat" data-cat="rings">Кольца <span>4</span></button></li>
+            <li><button class="js-filter-cat" data-cat="medallions">Образки <span>4</span></button></li>
+            <li><button class="js-filter-cat" data-cat="ladanki">Ладанки, мощевики <span>2</span></button></li>
+            <li><button class="js-filter-cat" data-cat="chains">Цепи, браслеты, гайтаны <span>4</span></button></li>
+            <li><button class="js-filter-cat" data-cat="spoons">Ложки, ионизаторы <span>3</span></button></li>
+            <li><button class="js-filter-cat" data-cat="earrings">Серьги православные <span>3</span></button></li>
+            <li><button class="js-filter-cat" data-cat="secular">Светский ассортимент <span>4</span></button></li>
+          </ul>
+        </div>
+
+        <div class="filters__group">
+          <div class="filters__title">Цена, ₽</div>
+          <div class="filters__price">
+            <input type="number" placeholder="от" class="js-price-min">
+            <input type="number" placeholder="до" class="js-price-max">
+          </div>
+          <button class="btn btn--sm js-price-apply" style="margin-top:16px; width:100%; justify-content:center;">Применить</button>
+        </div>
+
+        <div class="filters__group">
+          <button class="text-link js-filter-clear" style="color:var(--accent);">Сбросить фильтры</button>
+        </div>
+      </aside>
+
+      <div>
+        <div class="toolbar">
+          <span class="toolbar__count js-toolbar-count">Показано 30 из 30 товаров</span>
+          <div class="toolbar__sort">
+            <span>Сортировка:</span>
+            <select class="js-sort">
+              <option value="default">По умолчанию</option>
+              <option value="new">Сначала новинки</option>
+              <option value="price-asc">Цена: по возрастанию</option>
+              <option value="price-desc">Цена: по убыванию</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="prod-grid js-product-grid" style="transition:opacity .2s ease;"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <a href="index.html" class="logo">
+        <svg class="icon logo__mark"><use href="assets/img/icons.svg#icon-stamp"></use></svg>
+        <span class="logo__type">
+          <span class="logo__name">925 Проба</span>
+          <span class="logo__sub" style="color:#8f8a7c;">Серебряная мастерская</span>
+        </span>
+      </a>
+      <p>Православные украшения и церковная утварь ручной работы из серебра 925 пробы с 2009 года.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+      </div>
+    </div>
+    <div>
+      <h4>Каталог</h4>
+      <ul>
+        <li><a href="catalog.html?cat=crosses">Кресты</a></li>
+        <li><a href="catalog.html?cat=rings">Кольца</a></li>
+        <li><a href="catalog.html?cat=medallions">Образки</a></li>
+        <li><a href="catalog.html?cat=chains">Цепи, браслеты</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Мастерская</h4>
+      <ul>
+        <li><a href="about.html">О мастерской</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="contacts.html#delivery">Доставка и оплата</a></li>
+        <li><a href="contacts.html">Розничным покупателям</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="tel:+79011976905">8 901 197-69-05</a></li>
+        <li><a href="tel:+79038960950">8 903 896-09-50</a></li>
+        <li><a href="mailto:proba925@mail.ru">proba925@mail.ru</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© <span data-year></span> 925 Проба — ювелирная мастерская. Все права защищены.</span>
+    <span>Изготовлено с уважением к канону</span>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>925 Проба — ювелирная мастерская православного серебра</title>
+<meta name="description" content="Мастерская «925 Проба» — православные украшения и церковная утварь ручной работы из серебра 925 пробы. Кресты, кольца, образки, цепи, крестильные наборы.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ===================== TOPLINE ===================== -->
+<div class="topline">
+  <div class="wrap">
+    <span>Ручная работа · Именное клеймо · Отправка по России</span>
+    <a class="topline__tel" href="tel:+79011976905">8 901 197-69-05</a>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header">
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <svg class="icon logo__mark"><use href="assets/img/icons.svg#icon-stamp"></use></svg>
+      <span class="logo__type">
+        <span class="logo__name">925 Проба</span>
+        <span class="logo__sub">Серебряная мастерская</span>
+      </span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О мастерской</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="catalog.html" class="text-link">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-search"></use></svg>
+        Поиск
+      </a>
+      <a href="#" class="icon-btn" aria-label="Избранное">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-check"></use></svg>
+      </a>
+      <a href="#" class="icon-btn" aria-label="Корзина">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-bag"></use></svg>
+        <span class="count js-cart-count">0</span>
+      </a>
+      <button class="burger icon-btn" aria-label="Меню">
+        <svg class="icon"><use href="assets/img/icons.svg#icon-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== MOBILE NAV ===================== -->
+<div class="mobile-nav">
+  <div class="mobile-nav__top">
+    <span class="logo__name">Меню</span>
+    <button class="mobile-nav__close icon-btn" aria-label="Закрыть">
+      <svg class="icon"><use href="assets/img/icons.svg#icon-close"></use></svg>
+    </button>
+  </div>
+  <a href="index.html">Главная</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О мастерской</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__meta">
+    8 901 197-69-05<br>
+    proba925@mail.ru
+  </div>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="hero__grid"></div>
+  <div class="wrap">
+    <div class="hero__copy">
+      <div class="eyebrow">Мастерская с 2009 года</div>
+      <h1 class="title-1 hero__title">Серебро,<br><em>испытанное</em> временем</h1>
+      <p class="lede">Православные украшения и церковная утварь ручной работы из серебра 925 пробы. Каждое изделие проходит именное клеймение мастера.</p>
+      <div class="hero__actions">
+        <a href="catalog.html" class="btn">Смотреть каталог</a>
+        <a href="about.html" class="btn btn--accent">О мастерской</a>
+      </div>
+    </div>
+    <div class="hero__stamp">
+      <div class="hero__stamp-shadow"></div>
+      <div class="hero__stamp-ring"></div>
+      <svg class="icon hero__stamp-core"><use href="assets/img/icons.svg#icon-stamp"></use></svg>
+    </div>
+  </div>
+  <div class="hero__scroll">
+    <span>Листайте</span>
+    <span class="hero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span><svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Серебро 925 пробы <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Ручное литьё <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Именное клеймо <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Отправка по России</span>
+    <span><svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Серебро 925 пробы <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Ручное литьё <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Именное клеймо <svg class="icon"><use href="assets/img/icons.svg#icon-stamp"></use></svg> Отправка по России</span>
+  </div>
+</div>
+
+<!-- ===================== КАТЕГОРИИ ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="cat-head reveal">
+      <div>
+        <div class="eyebrow">Каталог</div>
+        <h2 class="title-2">Категории изделий</h2>
+      </div>
+      <a href="catalog.html" class="text-link">
+        Весь каталог
+        <svg class="icon"><use href="assets/img/icons.svg#icon-arrow"></use></svg>
+      </a>
+    </div>
+
+    <div class="cat-grid" id="cat-grid"></div>
+  </div>
+</section>
+
+<!-- ===================== НОВИНКИ ===================== -->
+<section class="section section--soft">
+  <div class="wrap">
+    <div class="cat-head reveal">
+      <div>
+        <div class="eyebrow">Новая коллекция</div>
+        <h2 class="title-2">Недавно в мастерской</h2>
+      </div>
+      <a href="catalog.html" class="text-link">
+        Все новинки
+        <svg class="icon"><use href="assets/img/icons.svg#icon-arrow"></use></svg>
+      </a>
+    </div>
+
+    <div class="prod-grid" id="new-grid"></div>
+  </div>
+</section>
+
+<!-- ===================== ПРОЦЕСС ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px; margin:0 auto 0; text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Как рождается украшение</div>
+      <h2 class="title-2">От эскиза до клейма пробы</h2>
+    </div>
+  </div>
+  <div class="wrap" style="padding:0;">
+    <div class="process reveal">
+      <div class="process__step">
+        <span class="process__num">01</span>
+        <div class="process__title">Эскиз</div>
+        <p class="process__text">Прорисовываем канонический образ или форму вручную, сверяясь с иконописным каноном.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">02</span>
+        <div class="process__title">Литьё формы</div>
+        <p class="process__text">Отливаем мастер-модель, с которой снимается форма для тиражирования.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">03</span>
+        <div class="process__title">Отливка в серебре</div>
+        <p class="process__text">Заливаем серебро 925 пробы в форму, получая заготовку изделия.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">04</span>
+        <div class="process__title">Ручная доводка</div>
+        <p class="process__text">Мастер вручную дорабатывает рельеф, чернение и полировку.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">05</span>
+        <div class="process__title">Клеймение</div>
+        <p class="process__text">Ставим именник и клеймо пробирной палаты — гарантия подлинности.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== СТАТИСТИКА ===================== -->
+<section class="section--ink section--tight">
+  <div class="wrap">
+    <div class="stat-row reveal">
+      <div class="stat">
+        <span class="stat__num" data-count="16" data-suffix="">0</span>
+        <div class="stat__label">Лет мастерской</div>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="4800" data-suffix="+">0</span>
+        <div class="stat__label">Изделий в год</div>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="925" data-suffix="">0</span>
+        <div class="stat__label">Проба серебра</div>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="8" data-suffix="">0</span>
+        <div class="stat__label">Мастеров в цеху</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ЦИТАТА ===================== -->
+<section class="section">
+  <div class="wrap">
+    <p class="quote reveal">«Мы не производим украшения — мы отливаем память. Каждый крест и образок несёт имя мастера, который отвечает за него своим клеймом»<span>Пётр Петров, основатель мастерской</span></p>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <a href="index.html" class="logo">
+        <svg class="icon logo__mark"><use href="assets/img/icons.svg#icon-stamp"></use></svg>
+        <span class="logo__type">
+          <span class="logo__name">925 Проба</span>
+          <span class="logo__sub" style="color:#8f8a7c;">Серебряная мастерская</span>
+        </span>
+      </a>
+      <p>Православные украшения и церковная утварь ручной работы из серебра 925 пробы с 2009 года.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+      </div>
+    </div>
+    <div>
+      <h4>Каталог</h4>
+      <ul>
+        <li><a href="catalog.html?cat=crosses">Кресты</a></li>
+        <li><a href="catalog.html?cat=rings">Кольца</a></li>
+        <li><a href="catalog.html?cat=medallions">Образки</a></li>
+        <li><a href="catalog.html?cat=chains">Цепи, браслеты</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Мастерская</h4>
+      <ul>
+        <li><a href="about.html">О мастерской</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="contacts.html#delivery">Доставка и оплата</a></li>
+        <li><a href="contacts.html">Розничным покупателям</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="tel:+79011976905">8 901 197-69-05</a></li>
+        <li><a href="tel:+79038960950">8 903 896-09-50</a></li>
+        <li><a href="mailto:proba925@mail.ru">proba925@mail.ru</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© <span data-year></span> 925 Проба — ювелирная мастерская. Все права защищены.</span>
+    <span>Изготовлено с уважением к канону</span>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  // Категории на главной
+  const catGrid = document.getElementById('cat-grid');
+  if (catGrid){
+    catGrid.innerHTML = CATEGORIES.map((c, i) => `
+      <a href="catalog.html?cat=${c.slug}" class="cat-card reveal reveal-delay-${(i % 4) + 1}">
+        <span class="cat-card__num">0${i + 1}</span>
+        <svg class="icon cat-card__icon"><use href="assets/img/icons.svg#${c.icon}"></use></svg>
+        <div>
+          <div class="cat-card__name">${c.title}</div>
+          <div class="cat-card__count">${c.desc}</div>
+        </div>
+      </a>`).join('');
+  }
+
+  // Новинки на главной
+  const newGrid = document.getElementById('new-grid');
+  if (newGrid){
+    const items = PRODUCTS.filter(p => p.new).slice(0, 4);
+    newGrid.innerHTML = items.map(p => `
+      <article class="prod-card reveal">
+        <a href="product.html?id=${p.id}" class="prod-card__media">
+          <span class="prod-card__badge">Новинка</span>
+          <button class="prod-card__wish" aria-label="В избранное" type="button">
+            <svg class="icon"><use href="assets/img/icons.svg#icon-check"></use></svg>
+          </button>
+          <svg class="icon"><use href="assets/img/icons.svg#${p.icon}"></use></svg>
+        </a>
+        <div class="prod-card__body">
+          <span class="prod-card__cat">${categoryTitle(p.cat)}</span>
+          <a href="product.html?id=${p.id}"><h3 class="prod-card__name">${p.name}</h3></a>
+          <span class="prod-card__spec">${p.spec} · ${p.weight}</span>
+          <div class="prod-card__row">
+            <span class="prod-card__price">${formatPrice(p.price)}</span>
+            <button class="prod-card__add js-add-to-cart" aria-label="В корзину" type="button">
+              <svg class="icon"><use href="assets/img/icons.svg#icon-bag"></use></svg>
+            </button>
+          </div>
+        </div>
+      </article>`).join('');
+
+    // повторно навешиваем обработчики и reveal
+    requestAnimationFrame(() => {
+      newGrid.querySelectorAll('.reveal').forEach(el => {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+        }, { threshold:.15 });
+        io.observe(el);
+      });
+      newGrid.querySelectorAll('.js-add-to-cart').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          document.querySelectorAll('.js-cart-count').forEach(el => {
+            el.textContent = (parseInt(el.textContent || '0') || 0) + 1;
+            el.classList.add('is-visible');
+          });
+        });
+      });
+      newGrid.querySelectorAll('.prod-card__wish').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          btn.animate([{ transform:'scale(1)' }, { transform:'scale(1.3)' }, { transform:'scale(1)' }], { duration:380 });
+        });
+      });
+    });
+  }
+</script>
+</body>
+</html>
